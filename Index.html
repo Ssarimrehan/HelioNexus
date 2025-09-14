@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Helio Nexus — Solar Panel Cleaning & Affordable Robotics</title>
+    <meta
+      name="description"
+      content="Helio Nexus keeps solar panels at peak performance with professional cleaning services and affordable robots for residential and commercial arrays."
+    />
+    <!-- Tailwind CSS -->
+    <link
+      href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-color-dark: #121212;
+        --bg-color-light: #ffffff;
+        --text-color-dark: #e5e5e5;
+        --text-color-light: #121212;
+        --primary-color-dark: #2ecc71;
+        --primary-color-light: #2ecc71;
+        --secondary-color-dark: #3498db;
+        --secondary-color-light: #3498db;
+        --logo-dark: url("helio-nexus-logo-renewable-dark-theme.svg");
+        --logo-light: url("renewable-light.svg");
+        --transition-duration: 0.3s;
+      }
+
+      /* Default theme is Light */
+      .light-theme {
+        --bg-color: var(--bg-color-light);
+        --text-color: var(--text-color-light);
+        --primary-color: var(--primary-color-light);
+        --secondary-color: var(--secondary-color-light);
+        --logo: var(--logo-light);
+      }
+
+      /* Dark Theme Variables */
+      .dark-theme {
+        --bg-color: var(--bg-color-dark);
+        --text-color: var(--text-color-dark);
+        --primary-color: var(--primary-color-dark);
+        --secondary-color: var(--secondary-color-dark);
+        --logo: var(--logo-dark);
+      }
+
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        transition: background-color var(--transition-duration),
+          color var(--transition-duration);
+      }
+
+      .logo {
+        max-width: 180px;
+        max-height: 60px;
+        background-image: var(--logo);
+        background-size: contain;
+        background-repeat: no-repeat;
+        height: 60px;
+        transition: background-image var(--transition-duration);
+      }
+
+      .theme-toggle:checked + .theme-switch-label .theme-switch-text {
+        color: var(--primary-color);
+      }
+
+      /* Button for the toggle */
+      .theme-switch-text {
+        transition: color var(--transition-duration);
+      }
+
+      /* Dropdown */
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+      }
+
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+
+      .dropdown-content a {
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      /* Ensure text contrast for readability */
+      .text-light {
+        color: #fff;
+      }
+
+      .text-dark {
+        color: #333;
+      }
+    </style>
+  </head>
+  <body class="antialiased light-theme">
+    <a
+      href="#main"
+      class="absolute -top-10 left-2 focus:top-2 bg-white px-3 py-2 rounded shadow focus:outline-none focus:ring-2 focus:ring-purple-500"
+      >Skip to content</a
+    >
+
+    <!-- Header -->
+    <header class="bg-gray-900 border-b border-gray-700">
+      <div class="container mx-auto px-4">
+        <nav
+          class="flex items-center justify-between py-4"
+          aria-label="Primary"
+        >
+          <a
+            href="index.html"
+            class="flex items-center"
+            aria-label="Helio Nexus"
+          >
+            <img
+              src="renewable-light.svg"
+              class="logo"
+              alt="Helio Nexus Logo"
+            />
+          </a>
+
+          <ul class="flex items-center space-x-6">
+            <li class="dropdown">
+              <button class="font-semibold text-gray-100">Menu</button>
+              <div class="dropdown-content">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+              </div>
+            </li>
+            <li>
+              <label for="theme-toggle" class="cursor-pointer">
+                <span class="theme-switch-text">Toggle Theme</span>
+                <input
+                  type="checkbox"
+                  id="theme-toggle"
+                  class="theme-toggle hidden"
+                />
+                <span
+                  class="inline-block w-10 h-6 bg-gray-600 rounded-full relative"
+                >
+                  <span
+                    class="absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform duration-300 ease-in-out"
+                  ></span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="text-white bg-gradient-custom py-20">
+        <div class="container mx-auto px-4">
+          <h1 class="text-4xl font-extrabold text-center">Helio Nexus</h1>
+          <p class="mt-5 text-lg text-indigo-50 max-w-prose text-center">
+            Welcome to Helio Nexus! We're revolutionizing solar panel cleaning
+            with smart robotics.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-gray-700 bg-gray-900">
+      <div class="container mx-auto px-4">
+        <div
+          class="py-8 flex flex-col md:flex-row md:items-center md:justify-between"
+        >
+          <p class="text-gray-400">© 2025 Helio Nexus. All rights reserved.</p>
+          <nav aria-label="Footer" class="mt-4 md:mt-0">
+            <ul class="flex items-center space-x-6">
+              <li>
+                <a href="index.html" class="text-gray-400 hover:text-gray-100"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="about.html" class="text-gray-400 hover:text-gray-100"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="text-gray-400 hover:text-gray-100"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const themeToggle = document.getElementById("theme-toggle");
+      themeToggle.addEventListener("change", function () {
+        if (this.checked) {
+          document.body.classList.replace("light-theme", "dark-theme");
+        } else {
+          document.body.classList.replace("dark-theme", "light-theme");
+        }
+      });
+    </script>
+  </body>
+</html>

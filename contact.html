@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Contact Helio Nexus — Solar Panel Cleaning & Affordable Robotics
+    </title>
+    <meta
+      name="description"
+      content="Get in touch with Helio Nexus for solar panel cleaning and robotic solutions for residential and commercial solar arrays."
+    />
+    <!-- Tailwind CSS -->
+    <link
+      href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .logo {
+        max-width: 180px;
+        max-height: 60px;
+        background-image: var(--logo);
+        background-size: contain;
+        background-repeat: no-repeat;
+        height: 60px;
+        transition: background-image 0.3s;
+      }
+    </style>
+  </head>
+  <body class="antialiased light-theme">
+    <a
+      href="#main"
+      class="absolute -top-10 left-2 focus:top-2 bg-white px-3 py-2 rounded shadow focus:outline-none focus:ring-2 focus:ring-purple-500"
+      >Skip to content</a
+    >
+
+    <!-- Header -->
+    <header class="bg-gray-900 border-b border-gray-700">
+      <div class="container mx-auto px-4">
+        <nav
+          class="flex items-center justify-between py-4"
+          aria-label="Primary"
+        >
+          <a
+            href="index.html"
+            class="flex items-center"
+            aria-label="Helio Nexus"
+          >
+            <img
+              src="renewable-light.svg"
+              class="logo"
+              alt="Helio Nexus Logo"
+            />
+          </a>
+
+          <ul class="flex items-center space-x-6">
+            <li class="dropdown">
+              <button class="font-semibold text-gray-100">Menu</button>
+              <div class="dropdown-content">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+              </div>
+            </li>
+            <li>
+              <label for="theme-toggle" class="cursor-pointer">
+                <span class="theme-switch-text">Toggle Theme</span>
+                <input
+                  type="checkbox"
+                  id="theme-toggle"
+                  class="theme-toggle hidden"
+                />
+                <span
+                  class="inline-block w-10 h-6 bg-gray-600 rounded-full relative"
+                >
+                  <span
+                    class="absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform duration-300 ease-in-out"
+                  ></span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main id="main">
+      <section class="text-white bg-gradient-custom py-20">
+        <div class="container mx-auto px-4">
+          <h1 class="text-4xl font-extrabold text-center">
+            Contact Helio Nexus
+          </h1>
+          <p class="mt-5 text-lg text-indigo-50 max-w-prose text-center">
+            Have questions about our solar panel cleaning services or robotic
+            solutions? Get in touch with us today for a quote or consultation.
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact Form -->
+      <section class="py-16">
+        <div class="container mx-auto px-4">
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-100">
+            Get in Touch
+          </h2>
+          <form class="mt-6 space-y-6" method="post" action="submit_form.php">
+            <div>
+              <label for="name" class="block text-gray-300">Name</label>
+              <
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
